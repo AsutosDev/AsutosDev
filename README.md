@@ -1,4 +1,4 @@
-👋 Hey, I’m Aashutosh
+#👋 Hey, I’m Aashutosh
 
 🚀 Computer Science Student
 💻 Web Development • Data Engineering • AI
@@ -6,7 +6,7 @@
 
 ⸻
 
-🧠 About Me
+#🧠 About Me
 
 I’m deeply focused on mastering the intersection of Web Development, Data Engineering, and Artificial Intelligence.
 
@@ -18,7 +18,7 @@ Whether it’s designing scalable systems, optimizing algorithms, or crafting cl
 
 ⸻
 
-🏗 What I’m Currently Working On
+#🏗 What I’m Currently Working On
 	•	⚡ Building scalable full-stack applications
 	•	🧮 Writing cleaner, more efficient algorithms
 	•	📊 Exploring structured data systems & pipelines
@@ -27,7 +27,7 @@ Whether it’s designing scalable systems, optimizing algorithms, or crafting cl
 
 ⸻
 
-🏆 Hackathons
+#🏆 Hackathons
 
 Hackathons are where I test myself.
 
@@ -35,7 +35,7 @@ I like solving real-world problems under pressure, turning messy data into usefu
 
 ⸻
 
-🛠 Tech Stack
+#🛠 Tech Stack
 
 Languages:
 JavaScript • Python • HTML • CSS
@@ -51,7 +51,7 @@ Git • GitHub • VS Code • Figma
 
 ⸻
 
-📌 Current Goal
+#📌 Current Goal
 
 To become someone who doesn’t just write code —
 but builds systems that scale, perform, and matter.
