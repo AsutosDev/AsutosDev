@@ -1,57 +1,63 @@
-# 👋 Hey, I’m Aashutosh
+# Aashutosh Kafle
 
-🚀 Computer Science Student
-💻 Web Development • Data Engineering • AI
-🔥 Hackathon Builder
+**Computer Science Student · Software & Systems**
 
-⸻
+I’m a Computer Science student interested in understanding how software works beneath the surface — from application development and algorithms to operating systems and system-level programming.
 
-# 🧠 About Me
+I learn primarily by building projects, experimenting with ideas, and understanding the fundamentals behind the tools I use.
 
-I’m deeply focused on mastering the intersection of Web Development, Data Engineering, and Artificial Intelligence.
+## About Me
 
-I learn by building.
-I grow by experimenting.
-I improve by shipping.
+* Interested in **software engineering, systems programming, and computer science fundamentals**
+* Enjoy building projects that involve **problem solving, algorithms, and low-level concepts**
+* Exploring **Web Development, Data Engineering, and AI/ML**
+* Comfortable working with **C++, Python, JavaScript, and Git**
+* Prefer learning through hands-on projects and experimentation
 
-Whether it’s designing scalable systems, optimizing algorithms, or crafting clean user experiences — I enjoy turning complex ideas into working solutions.
+## Featured Project
 
-⸻
+### AashShell
 
-# 🏗 What I’m Currently Working On
-•	⚡ Building scalable full-stack applications
-•	🧮 Writing cleaner, more efficient algorithms
-•	📊 Exploring structured data systems & pipelines
-•	🎯 Improving UI/UX thinking
-•	🤖 Preparing for deeper AI/ML specialization
+A Unix-like command-line shell built from scratch in C++ for macOS.
 
-⸻
+Implemented:
 
-# 🏆 Hackathons
+* Process creation and execution using `fork()`, `execvp()`, and `waitpid()`
+* Pipes and inter-process communication
+* Input/output redirection
+* Shell operators `&&` and `||`
+* Command and quote parsing
+* Environment variables
+* Interactive command history and terminal input handling
 
-Hackathons are where I test myself.
+**Version:** v1.0.0
 
-I like solving real-world problems under pressure, turning messy data into useful insights, and shipping functional prototypes fast.
+## What I'm Working On
 
-⸻
+* Strengthening my understanding of **data structures and algorithms**
+* Building projects involving **systems and software engineering**
+* Exploring **AI/ML and data-driven applications**
+* Improving code quality, architecture, and problem-solving skills
 
-# 🛠 Tech Stack
+## Tech Stack
 
-Languages:
-JavaScript • Python • HTML • CSS
+**Languages**
+C++ · Python · JavaScript · HTML · CSS
 
-Frontend:
-React • TypeScript
+**Frameworks & Technologies**
+React · TypeScript · Node.js · APIs
 
-Backend (Learning & Building):
-Node.js • APIs • Database Integration
+**Tools**
+Git · GitHub · VS Code · Figma
 
-Tools:
-Git • GitHub • VS Code • Figma
+## Hackathons
 
-⸻
+I enjoy hackathons as an opportunity to work under constraints, solve practical problems, and turn ideas into functional prototypes.
 
-# 📌 Current Goal
+## Currently Learning
 
-To become someone who doesn’t just write code —
-but builds systems that scale, perform, and matter.
+**Computer Science · Systems Programming · Software Engineering · AI/ML**
+
+---
+
+> Learn the fundamentals. Build things. Understand why they work.
